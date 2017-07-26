@@ -1,4 +1,4 @@
-Simple deployment with [Docker Compose](https://docs.docker.com/compose/)Docker Compose:
+Simple deployment with [Docker Compose](https://docs.docker.com/compose/):
 
 ```yaml
 version: '2'
